@@ -1,18 +1,33 @@
-<img src="assets/kedi.svg" alt="British Shorthair kedi" width="170" align="right">
+<img src="assets/kedi.svg" alt="British Shorthair kedi" width="150" align="right">
 
 ### Projeler
 
-**Oyunlar**
-- [Taşınma Günleri](https://github.com/HQPE/ai-projects-tasinma-gunleri): tarayıcıda oynanan sakin bir piksel oyun ([oyna](https://hqpe.github.io/ai-projects-tasinma-gunleri/))
-- [Tvarn](https://github.com/HQPE/ai-projects-tvarn): Three.js ile 3D bir viking meyhanesi ([aç](https://hqpe.github.io/ai-projects-tvarn/))
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/"><img src="assets/tasinma-gunleri.png" alt="Taşınma Günleri" width="100%"></a>
+<b><a href="https://github.com/HQPE/ai-projects-tasinma-gunleri">Taşınma Günleri</a></b>: kutulardan eşya çıkarıp odaya yerleştirdiğin sakin bir piksel oyun. <a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/">Oyna</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://hqpe.github.io/ai-projects-tvarn/"><img src="assets/tvarn.png" alt="Tvarn" width="100%"></a>
+<b><a href="https://github.com/HQPE/ai-projects-tvarn">Tvarn</a></b>: Three.js ile 3D bir viking meyhanesi. Vikingleri izle, bira ısmarla. <a href="https://hqpe.github.io/ai-projects-tvarn/">Aç</a>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://hqpe.github.io/ai-projects-phishing-avcisi/"><img src="assets/phishing.png" alt="Phishing Avcısı" width="100%"></a>
+<b><a href="https://github.com/HQPE/ai-projects-phishing-avcisi">Phishing Avcısı</a></b>: şüpheli bir linkin gerçekte nereye gittiğini ve kullandığı hileleri gösterir. <a href="https://hqpe.github.io/ai-projects-phishing-avcisi/">Dene</a>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/HQPE/ai-projects-masaustu-bitki"><img src="assets/saksi.png" alt="Saksı" width="100%"></a>
+<b><a href="https://github.com/HQPE/ai-projects-masaustu-bitki">Saksı</a></b> ve <b><a href="https://github.com/HQPE/ai-projects-masaustu-kedi">Simit</a></b>: masaüstünde günler içinde büyüyen bir bitki ve pencerelerin üstünde dolaşan bir kedi.
+</td>
+</tr>
+</table>
 
-**Windows araçları**
+**Diğer projeler**
+- [CVE Tarayıcı](https://github.com/HQPE/ai-projects-cve-checker): kurulu programlardaki bilinen açıkları NVD'den bulup önceliklendirir
 - [Disk Haritası](https://github.com/HQPE/ai-projects-disk-map): diski neyin doldurduğunu gösterir, güvenle silinebilecekleri listeler
 - [PC Sağlık Kontrolü](https://github.com/HQPE/ai-projects-pc-health-check): donanım ve ayarları kontrol edip rapor çıkarır
-- [Simit](https://github.com/HQPE/ai-projects-masaustu-kedi) ve [Saksı](https://github.com/HQPE/ai-projects-masaustu-bitki): masaüstü kedisi ve günler içinde büyüyen bitki
-
-**Siber güvenlik**
-- [Phishing Avcısı](https://github.com/HQPE/ai-projects-phishing-avcisi): şüpheli bir linkin gerçekte nereye gittiğini ve kullandığı hileleri gösterir ([aç](https://hqpe.github.io/ai-projects-phishing-avcisi/))
-- [CVE Tarayıcı](https://github.com/HQPE/ai-projects-cve-checker): kurulu programlardaki bilinen açıkları NVD'den bulup önceliklendirir
 - [NetSec Toolkit](https://github.com/HQPE/ai-projects-netsec-toolkit): subnet hesaplama, port tarama, SSH log analizi
 - CTF çözüm notları: [TryHackMe](https://github.com/HQPE/TryHackMe_Writeups), [OverTheWire](https://github.com/HQPE/OverTheWire_Writeup), [LetsDefend](https://github.com/HQPE/LetsDefend)
