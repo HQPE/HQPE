@@ -7,20 +7,24 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<h4 align="center">Web oyunu</h4>
 <a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/"><img src="assets/tasinma-gunleri.png" alt="Taşınma Günleri" width="100%"></a>
 <b><a href="https://github.com/HQPE/ai-projects-tasinma-gunleri">Taşınma Günleri</a></b>: kutulardan eşya çıkarıp odaya yerleştirdiğin sakin bir piksel oyun. <a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/">Oyna</a>
 </td>
 <td width="50%" valign="top">
+<h4 align="center">3D web oyunu</h4>
 <a href="https://hqpe.github.io/ai-projects-tvarn/"><img src="assets/tvarn.png" alt="Tvarn" width="100%"></a>
 <b><a href="https://github.com/HQPE/ai-projects-tvarn">Tvarn</a></b>: Three.js ile 3D bir viking meyhanesi. Vikingleri izle, bira ısmarla. <a href="https://hqpe.github.io/ai-projects-tvarn/">Aç</a>
 </td>
 </tr>
 <tr>
 <td width="50%" valign="top">
+<h4 align="center">Siber güvenlik aracı</h4>
 <a href="https://hqpe.github.io/ai-projects-phishing-avcisi/"><img src="assets/phishing.png" alt="Phishing Avcısı" width="100%"></a>
 <b><a href="https://github.com/HQPE/ai-projects-phishing-avcisi">Phishing Avcısı</a></b>: şüpheli bir linkin gerçekte nereye gittiğini ve kullandığı hileleri gösterir. <a href="https://hqpe.github.io/ai-projects-phishing-avcisi/">Dene</a>
 </td>
 <td width="50%" valign="top">
+<h4 align="center">Masaüstü uygulaması</h4>
 <a href="https://github.com/HQPE/ai-projects-masaustu-bitki"><img src="assets/saksi.png" alt="Saksı" width="100%"></a>
 <b><a href="https://github.com/HQPE/ai-projects-masaustu-bitki">Saksı</a></b> ve <b><a href="https://github.com/HQPE/ai-projects-masaustu-kedi">Simit</a></b>: masaüstünde günler içinde büyüyen bir bitki ve pencerelerin üstünde dolaşan bir kedi.
 </td>
