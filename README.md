@@ -12,9 +12,9 @@
 <b><a href="https://github.com/HQPE/ai-projects-tasinma-gunleri">Taşınma Günleri</a></b>: kutulardan eşya çıkarıp odaya yerleştirdiğin sakin bir piksel oyun. <a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/">Oyna</a>
 </td>
 <td width="50%" valign="top">
-<h4 align="center">3D web oyunu</h4>
-<a href="https://hqpe.github.io/ai-projects-tvarn/"><img src="assets/tvarn.png" alt="Tvarn" width="100%"></a>
-<b><a href="https://github.com/HQPE/ai-projects-tvarn">Tvarn</a></b>: Three.js ile 3D bir viking meyhanesi. Vikingleri izle, bira ısmarla. <a href="https://hqpe.github.io/ai-projects-tvarn/">Aç</a>
+<h4 align="center">CTF writeup'ları</h4>
+<a href="https://github.com/HQPE/TryHackMe_Writeups"><img src="assets/tryhackme.png" alt="TryHackMe writeup'ları" width="100%"></a>
+<b><a href="https://github.com/HQPE/TryHackMe_Writeups">TryHackMe Writeups</a></b>: Easy, Medium ve etkinlik odalarının adım adım çözüm notları. <a href="https://tryhackme.com/p/Mth0pe">Profilim</a>
 </td>
 </tr>
 <tr>
@@ -32,8 +32,9 @@
 </table>
 
 **Diğer projeler**
+- [Tvarn](https://github.com/HQPE/ai-projects-tvarn): Three.js ile 3D bir viking meyhanesi ([aç](https://hqpe.github.io/ai-projects-tvarn/))
 - [CVE Tarayıcı](https://github.com/HQPE/ai-projects-cve-checker): kurulu programlardaki bilinen açıkları NVD'den bulup önceliklendirir
 - [Disk Haritası](https://github.com/HQPE/ai-projects-disk-map): diski neyin doldurduğunu gösterir, güvenle silinebilecekleri listeler
 - [PC Sağlık Kontrolü](https://github.com/HQPE/ai-projects-pc-health-check): donanım ve ayarları kontrol edip rapor çıkarır
 - [NetSec Toolkit](https://github.com/HQPE/ai-projects-netsec-toolkit): subnet hesaplama, port tarama, SSH log analizi
-- CTF çözüm notları: [TryHackMe](https://github.com/HQPE/TryHackMe_Writeups), [OverTheWire](https://github.com/HQPE/OverTheWire_Writeup), [LetsDefend](https://github.com/HQPE/LetsDefend)
+- Diğer CTF notları: [OverTheWire](https://github.com/HQPE/OverTheWire_Writeup), [LetsDefend](https://github.com/HQPE/LetsDefend)
