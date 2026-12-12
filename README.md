@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  Küçük ama gerçekten işe yarayan şeyler yapmayı seviyorum: tek tıkla çalışan Windows araçları, tarayıcıda oynanan sakin bir oyun, masaüstünde dolaşan bir kedi. Hepsi <b>AI Projects</b> serisinin parçası; kurulum gerektirmez.
+  Küçük ama gerçekten işe yarayan şeyler yapmayı seviyorum: tek tıkla çalışan Windows araçları, tarayıcıda oynanan oyunlar, masaüstünde dolaşan bir kedi ve büyüyen bir saksı. Hepsi <b>AI Projects</b> serisinin parçası; kurulum gerektirmez.
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 
 ---
 
-## 🎮 Oyun
+## 🎮 Oyunlar
 
 <table>
 <tr>
@@ -29,37 +29,62 @@ Bütün çizimler ve lo-fi müzik kodla üretiliyor. Tek bir HTML dosyası; tele
 
 </td>
 </tr>
+<tr>
+<td width="55%"><a href="https://hqpe.github.io/ai-projects-tvarn/"><img src="assets/tvarn.png" alt="Tvarn: viking meyhanesi" width="100%"></a></td>
+<td>
+
+### [Tvarn](https://github.com/HQPE/ai-projects-tvarn)
+
+Fırtınalı bir kuzey gecesi, şömineli bir viking meyhanesi. Vikingler içeri doluşuyor, bira içiyor, sohbet ediyor, ozan çalıyor. Kamerayı çevir, misafir çağır, herkese bira ısmarla.
+
+Three.js ile 3D, tek bir HTML dosyası.
+
+<a href="https://hqpe.github.io/ai-projects-tvarn/"><img src="https://img.shields.io/badge/▶%20Tarayıcıda%20aç-c9a45c?style=flat-square" alt="Aç"></a>
+
+</td>
+</tr>
 </table>
 
 ## 🛠 Windows araçları
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/HQPE/ai-projects-disk-map"><img src="assets/disk-haritasi.png" alt="Disk Haritası raporu" width="100%"></a>
 
 **[Disk Haritası](https://github.com/HQPE/ai-projects-disk-map)**<br>
 Diskini ne dolduruyor? Tıklanabilir disk haritası, güvenle silinebilen önbellekler, aylardır açılmayan oyunlar ve kopya dosyalar.
 </td>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/HQPE/ai-projects-cve-checker"><img src="assets/cve-tarayici.png" alt="CVE tarama raporu" width="100%"></a>
 
 **[CVE Tarayıcı](https://github.com/HQPE/ai-projects-cve-checker)**<br>
 Bilgisayardaki programları bulur, kurulu sürümlerindeki bilinen güvenlik açıklarını NVD'den çeker ve hangisini önce güncellemen gerektiğini sıralar.
 </td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+<td width="33%" valign="top">
 <a href="https://github.com/HQPE/ai-projects-pc-health-check"><img src="assets/pc-saglik.png" alt="PC Sağlık Raporu" width="100%"></a>
 
 **[PC Sağlık Kontrolü](https://github.com/HQPE/ai-projects-pc-health-check)**<br>
 RAM, diskler, sürücüler, BIOS ve oyun ayarlarını tek tıkla kontrol edip "yapılacaklar" listesiyle renkli bir rapor çıkarır.
 </td>
+</tr>
+</table>
+
+## 🐾 Masaüstü arkadaşları
+
+<table>
+<tr>
 <td width="50%" valign="top">
 <a href="https://github.com/HQPE/ai-projects-masaustu-kedi"><img src="assets/simit.png" alt="Simit masaüstü kedisi" width="100%"></a>
 
 **[Simit: masaüstü kedisi](https://github.com/HQPE/ai-projects-masaustu-kedi)**<br>
 Pencerelerin üstünde dolaşan, tıklayınca mırlayan, uzun çalışınca mola hatırlatan piksel kedi.
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/HQPE/ai-projects-masaustu-bitki"><img src="assets/saksi.png" alt="Saksı: dört bitki türü" width="100%"></a>
+
+**[Saksı: masaüstü bitkisi](https://github.com/HQPE/ai-projects-masaustu-bitki)**<br>
+Gerçek zamanla, günler içinde büyüyen piksel bitki. Sularsan serpilir, unutursan sararıp sarkar, mola verdikçe güneşlenir.
 </td>
 </tr>
 </table>
