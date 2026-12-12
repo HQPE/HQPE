@@ -1,5 +1,5 @@
 <a href="https://tryhackme.com/p/Mth0pe"><img src="https://tryhackme-badges.s3.amazonaws.com/Mth0pe.png" alt="TryHackMe profilim" align="left"></a>
-<img src="assets/kedi.svg" alt="British Shorthair kedi" width="150" align="right">
+<img src="assets/kedi.svg" alt="Kedim Loki" title="Loki" width="150" align="right">
 <br clear="all">
 
 ### Projeler
@@ -32,7 +32,7 @@
 </table>
 
 **Diğer projeler**
-- [Hack Odası](https://github.com/HQPE/ai-projects-hack-odasi): gece yarısı odanda bir CTF makinesi çözdüğün piksel oyun ([oyna](https://hqpe.github.io/ai-projects-hack-odasi/))
+- [Hack Odası](https://github.com/HQPE/ai-projects-hack-odasi): gece yarısı bir CTF makinesi çözdüğün piksel oyun; kedim Loki de klavyenin yanında ([oyna](https://hqpe.github.io/ai-projects-hack-odasi/))
 - [Log Dedektifi](https://github.com/HQPE/ai-projects-log-dedektifi): Windows olay günlüklerindeki saldırı izlerini zaman çizelgesinde gösterir ([örnek rapor](https://hqpe.github.io/ai-projects-log-dedektifi/rapor.html))
 - [Tvarn](https://github.com/HQPE/ai-projects-tvarn): Three.js ile 3D bir viking meyhanesi ([aç](https://hqpe.github.io/ai-projects-tvarn/))
 - [CVE Tarayıcı](https://github.com/HQPE/ai-projects-cve-checker): kurulu programlardaki bilinen açıkları NVD'den bulup önceliklendirir
@@ -40,3 +40,5 @@
 - [PC Sağlık Kontrolü](https://github.com/HQPE/ai-projects-pc-health-check): donanım ve ayarları kontrol edip rapor çıkarır
 - [NetSec Toolkit](https://github.com/HQPE/ai-projects-netsec-toolkit): subnet hesaplama, port tarama, SSH log analizi
 - Diğer CTF notları: [OverTheWire](https://github.com/HQPE/OverTheWire_Writeup), [LetsDefend](https://github.com/HQPE/LetsDefend)
+
+<sub>Sağ üstteki gri British Shorthair kedim Loki. Kod yazarken genelde klavyemin yanında uyur.</sub>
