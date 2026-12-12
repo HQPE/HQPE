@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 170" width="240" height="170" role="img" aria-label="Gri bir British Shorthair kedi, ekmek gibi oturmuş göz kırpıyor">
+  <style>
+    .breathe{transform-origin:120px 150px;animation:br 3.6s ease-in-out infinite}
+    @keyframes br{0%,100%{transform:scale(1,1)}50%{transform:scale(1.015,1.03)}}
+    .blink{transform-box:fill-box;transform-origin:center;animation:bl 5s infinite}
+    @keyframes bl{0%,90%,100%{transform:scaleY(1)}93%,95%{transform:scaleY(.08)}}
+    .tail{transform-origin:178px 140px;animation:tl 4s ease-in-out infinite}
+    @keyframes tl{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+    .ear{transform-box:fill-box;transform-origin:bottom center;animation:ea 7s infinite}
+    @keyframes ea{0%,80%,100%{transform:rotate(0)}83%{transform:rotate(-12deg)}86%{transform:rotate(0)}}
+    @media (prefers-reduced-motion:reduce){.breathe,.blink,.tail,.ear{animation:none}}
+  </style>
+  <!-- gölge -->
+  <ellipse cx="122" cy="156" rx="78" ry="8" fill="#000" opacity=".12"/>
+  <g class="breathe">
+    <!-- kuyruk -->
+    <path class="tail" d="M176 140 C205 140 214 120 204 108 C198 101 190 106 194 113 C199 122 190 132 172 132 Z" fill="#7d8a97"/>
+    <!-- gövde (ekmek) -->
+    <path d="M52 150 C44 118 66 92 112 90 C160 88 190 108 188 150 Z" fill="#8f9ba8"/>
+    <path d="M70 150 C68 130 84 118 108 117" fill="none" stroke="#7d8a97" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+    <!-- ön patiler -->
+    <ellipse cx="88" cy="150" rx="15" ry="7" fill="#9ca8b4"/>
+    <ellipse cx="120" cy="151" rx="15" ry="7" fill="#9ca8b4"/>
+    <!-- kulaklar -->
+    <g class="ear"><path d="M66 50 L70 24 Q72 20 76 23 L92 38 Z" fill="#7d8a97"/><path d="M71 44 L73 30 L84 39 Z" fill="#c9a3a6"/></g>
+    <path d="M150 38 L166 23 Q170 20 172 24 L176 50 Z" fill="#7d8a97"/>
+    <path d="M158 39 L169 30 L171 44 Z" fill="#c9a3a6"/>
+    <!-- baş: tombul yanaklar -->
+    <path d="M121 30 C160 30 182 50 182 74 C182 100 156 112 121 112 C86 112 60 100 60 74 C60 50 82 30 121 30 Z" fill="#97a3b0"/>
+    <!-- yüz alnı tonu -->
+    <path d="M102 36 Q121 32 140 36 Q130 44 121 44 Q112 44 102 36 Z" fill="#8a96a3" opacity=".7"/>
+    <!-- gözler (bakır) -->
+    <g class="blink"><ellipse cx="98" cy="70" rx="11" ry="12" fill="#d8892c"/><ellipse cx="98" cy="71" rx="4" ry="8" fill="#2a1d12"/><circle cx="101" cy="66" r="2.6" fill="#fff" opacity=".9"/></g>
+    <g class="blink"><ellipse cx="144" cy="70" rx="11" ry="12" fill="#d8892c"/><ellipse cx="144" cy="71" rx="4" ry="8" fill="#2a1d12"/><circle cx="147" cy="66" r="2.6" fill="#fff" opacity=".9"/></g>
+    <!-- burun ve ağız -->
+    <path d="M115 84 L127 84 L121 91 Z" fill="#6f6a76"/>
+    <path d="M121 91 Q121 97 114 98 M121 91 Q121 97 128 98" fill="none" stroke="#5d6672" stroke-width="2" stroke-linecap="round"/>
+    <!-- bıyık -->
+    <g stroke="#c8d0d8" stroke-width="1.4" stroke-linecap="round" opacity=".9">
+      <path d="M100 90 L72 86"/><path d="M100 94 L72 96"/>
+      <path d="M142 90 L170 86"/><path d="M142 94 L170 96"/>
+    </g>
+  </g>
+</svg>
