@@ -1,6 +1,5 @@
 <div align="right">
-<img src="assets/kedi.svg" alt="British Shorthair kedi" width="150"><br>
-<a href="https://tryhackme.com/p/Mth0pe"><img src="https://tryhackme-badges.s3.amazonaws.com/Mth0pe.png" alt="TryHackMe profilim"></a>
+<a href="https://tryhackme.com/p/Mth0pe"><img src="https://tryhackme-badges.s3.amazonaws.com/Mth0pe.png" alt="TryHackMe profilim" align="middle"></a>&nbsp;&nbsp;<img src="assets/kedi.svg" alt="British Shorthair kedi" width="150" align="middle">
 </div>
 
 ### Projeler
