@@ -32,6 +32,8 @@
 </table>
 
 **Diğer projeler**
+- [Hack Odası](https://github.com/HQPE/ai-projects-hack-odasi): gece yarısı odanda bir CTF makinesi çözdüğün piksel oyun ([oyna](https://hqpe.github.io/ai-projects-hack-odasi/))
+- [Log Dedektifi](https://github.com/HQPE/ai-projects-log-dedektifi): Windows olay günlüklerindeki saldırı izlerini zaman çizelgesinde gösterir ([örnek rapor](https://hqpe.github.io/ai-projects-log-dedektifi/rapor.html))
 - [Tvarn](https://github.com/HQPE/ai-projects-tvarn): Three.js ile 3D bir viking meyhanesi ([aç](https://hqpe.github.io/ai-projects-tvarn/))
 - [CVE Tarayıcı](https://github.com/HQPE/ai-projects-cve-checker): kurulu programlardaki bilinen açıkları NVD'den bulup önceliklendirir
 - [Disk Haritası](https://github.com/HQPE/ai-projects-disk-map): diski neyin doldurduğunu gösterir, güvenle silinebilecekleri listeler
