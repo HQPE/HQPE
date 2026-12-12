@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="HQPE: küçük, işe yarayan ve sevimli projeler">
+  <defs>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2b1d14"/><stop offset="1" stop-color="#3d2818"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.78" cy="0.25" r="0.6">
+      <stop offset="0" stop-color="#ffd68a" stop-opacity=".28"/><stop offset="1" stop-color="#ffd68a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grain" width="140" height="300" patternUnits="userSpaceOnUse">
+      <path d="M0 40 C40 36 90 46 140 40 M0 110 C50 104 80 118 140 108 M0 190 C30 186 100 196 140 188 M0 262 C60 256 90 268 140 260" stroke="#000" stroke-opacity=".10" fill="none" stroke-width="2"/>
+    </pattern>
+    <clipPath id="r"><rect width="1200" height="300" rx="18"/></clipPath>
+    <style>
+      .t{font-family:"Book Antiqua","Palatino Linotype",Palatino,Georgia,serif;fill:#f4e7cf}
+      .s{font-family:"Segoe UI",system-ui,-apple-system,sans-serif}
+      .tail{transform-origin:892px 238px;animation:sw 2.6s ease-in-out infinite}
+      .z{animation:zz 3s ease-in-out infinite;opacity:0}
+      .z2{animation-delay:1s}.z3{animation-delay:2s}
+      .steam{animation:st 4s ease-in-out infinite;opacity:.0}
+      .steam2{animation-delay:2s}
+      .breath{transform-origin:860px 236px;animation:br 3.2s ease-in-out infinite}
+      @keyframes sw{0%,100%{transform:rotate(0)}50%{transform:rotate(-7deg)}}
+      @keyframes zz{0%{opacity:0;transform:translate(0,0)}30%{opacity:.9}100%{opacity:0;transform:translate(10px,-26px)}}
+      @keyframes st{0%{opacity:0;transform:translateY(0)}40%{opacity:.5}100%{opacity:0;transform:translateY(-22px)}}
+      @keyframes br{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.035)}}
+    </style>
+  </defs>
+  <g clip-path="url(#r)">
+    <rect width="1200" height="300" fill="url(#wood)"/>
+    <rect width="1200" height="300" fill="url(#grain)"/>
+    <rect width="1200" height="300" fill="url(#lamp)"/>
+
+    <!-- yazılar -->
+    <text x="64" y="112" class="t" font-size="50">Merhaba, ben HQPE</text>
+    <text x="66" y="154" class="s" font-size="19" fill="#d8c3a0">Küçük, işe yarayan ve sevimli şeyler yapıyorum:</text>
+    <text x="66" y="180" class="s" font-size="19" fill="#d8c3a0">Windows araçları, tarayıcı oyunları ve siber güvenlik.</text>
+    <g class="s" font-size="14" font-weight="600">
+      <rect x="64" y="208" width="92" height="30" rx="15" fill="#5a1f1b"/><text x="110" y="228" text-anchor="middle" fill="#f4e7cf">Windows</text>
+      <rect x="166" y="208" width="112" height="30" rx="15" fill="#3b4a2a"/><text x="222" y="228" text-anchor="middle" fill="#f4e7cf">PowerShell</text>
+      <rect x="288" y="208" width="52" height="30" rx="15" fill="#3a2f5a"/><text x="314" y="228" text-anchor="middle" fill="#f4e7cf">C#</text>
+      <rect x="350" y="208" width="82" height="30" rx="15" fill="#22445a"/><text x="391" y="228" text-anchor="middle" fill="#f4e7cf">Python</text>
+      <rect x="442" y="208" width="106" height="30" rx="15" fill="#5a4a1f"/><text x="495" y="228" text-anchor="middle" fill="#f4e7cf">HTML / JS</text>
+      <rect x="558" y="208" width="136" height="30" rx="15" fill="#1f4a3e"/><text x="626" y="228" text-anchor="middle" fill="#f4e7cf">Siber güvenlik</text>
+    </g>
+
+    <!-- masa: kitap yığını, kupa -->
+    <g>
+      <rect x="980" y="226" width="150" height="20" rx="3" fill="#7a2c24"/><rect x="984" y="230" width="140" height="3" fill="#e9dcc2" opacity=".6"/>
+      <rect x="992" y="206" width="128" height="20" rx="3" fill="#2f5b93"/><rect x="996" y="210" width="118" height="3" fill="#e9dcc2" opacity=".6"/>
+      <rect x="1000" y="188" width="110" height="18" rx="3" fill="#2f6b3a"/>
+      <rect x="1094" y="130" width="10" height="66" rx="2" fill="#c9a45c" transform="rotate(8 1099 160)"/>
+      <g transform="translate(0 -8)"><path d="M1030 150 h44 v36 a10 10 0 0 1 -10 10 h-24 a10 10 0 0 1 -10 -10z" fill="#e9dcc2"/>
+      <path d="M1074 158 a10 10 0 0 1 0 20" fill="none" stroke="#e9dcc2" stroke-width="5"/>
+      <rect x="1036" y="156" width="32" height="6" rx="3" fill="#8a5a2b"/></g>
+      <path class="steam" d="M1044 140 c-6 -8 6 -12 0 -22" stroke="#f4e7cf" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <path class="steam steam2" d="M1058 140 c-6 -8 6 -12 0 -22" stroke="#f4e7cf" stroke-width="3" fill="none" stroke-linecap="round"/>
+    </g>
+
+    <!-- uyuyan kedi -->
+    <ellipse cx="868" cy="262" rx="86" ry="8" fill="#000" opacity=".28"/>
+    <g class="tail"><path d="M800 246 C770 244 772 268 812 266 C846 264 880 262 902 258" stroke="#5a3a26" stroke-width="17" fill="none" stroke-linecap="round"/>
+      <path d="M800 246 C770 244 772 268 812 266 C846 264 880 262 902 258" stroke="#f7b56e" stroke-width="12" fill="none" stroke-linecap="round"/></g>
+    <g class="breath">
+      <ellipse cx="856" cy="232" rx="66" ry="32" fill="#f7b56e" stroke="#5a3a26" stroke-width="3"/>
+      <path d="M826 204 q4 10 2 16 M848 201 q4 10 2 16 M870 202 q4 10 2 16" stroke="#e2924a" stroke-width="5" fill="none" stroke-linecap="round"/>
+    </g>
+    <ellipse cx="890" cy="260" rx="11" ry="7" fill="#fff3e3" stroke="#5a3a26" stroke-width="2.5"/>
+    <ellipse cx="912" cy="260" rx="11" ry="7" fill="#fff3e3" stroke="#5a3a26" stroke-width="2.5"/>
+    <g transform="translate(912 214) rotate(8)">
+      <path d="M-24 -14 q2 -24 10 -26 q6 6 8 18z" fill="#f7b56e" stroke="#5a3a26" stroke-width="3"/><path d="M-19 -16 q2 -12 6 -15 q3 4 4 11z" fill="#f4a1a8"/>
+      <path d="M24 -14 q-2 -24 -10 -26 q-6 6 -8 18z" fill="#f7b56e" stroke="#5a3a26" stroke-width="3"/><path d="M19 -16 q-2 -12 -6 -15 q-3 4 -4 11z" fill="#f4a1a8"/>
+      <ellipse cx="0" cy="0" rx="32" ry="27" fill="#f7b56e" stroke="#5a3a26" stroke-width="3"/>
+      <ellipse cx="0" cy="11" rx="17" ry="12" fill="#fff3e3"/>
+      <path d="M-18 -1 q6 6 12 0 M6 -1 q6 6 12 0" stroke="#3a2618" stroke-width="3" fill="none" stroke-linecap="round"/>
+      <ellipse cx="-21" cy="9" rx="6" ry="3.5" fill="#f48c96" opacity=".5"/><ellipse cx="21" cy="9" rx="6" ry="3.5" fill="#f48c96" opacity=".5"/>
+      <path d="M-3 6 h6 l-3 3.5z" fill="#f4a1a8"/>
+      <path d="M-6 11 a3 3 0 0 0 6 0 a3 3 0 0 0 6 0" stroke="#5a3a26" stroke-width="2" fill="none"/>
+    </g>
+    <g class="s" font-weight="700" fill="#e9dcc2">
+      <text class="z" x="944" y="186" font-size="18">z</text>
+      <text class="z z2" x="958" y="170" font-size="14">z</text>
+      <text class="z z3" x="968" y="156" font-size="11">z</text>
+    </g>
+  </g>
+</svg>
