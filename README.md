@@ -32,6 +32,8 @@
 </table>
 
 **Diğer projeler**
+- [Kamp Ateşi](https://github.com/HQPE/ai-projects-masaustu-kamp): sen çalıştıkça büyüyen piksel ateş ve odak sayacı; Loki yanında uyur
+- [Kaset](https://github.com/HQPE/ai-projects-masaustu-kaset): çalan şarkıyı masaüstünde dönen bir piksel kasette gösterir; Loki kulaklığıyla dinler
 - [Pencere Havası](https://github.com/HQPE/ai-projects-masaustu-pencere): masaüstünde dışarıdaki gerçek havayı gösteren piksel pencere; pervazında Loki oturur
 - [Akvaryum](https://github.com/HQPE/ai-projects-masaustu-akvaryum): görev çubuğunun üstünde yaşayan piksel balıklar; bilgisayar ısındıkça su bulanır, disk doldukça yosun artar
 - [Hack Odası](https://github.com/HQPE/ai-projects-hack-odasi): gece yarısı bir CTF makinesi çözdüğün piksel oyun; kedim Loki de klavyenin yanında ([oyna](https://hqpe.github.io/ai-projects-hack-odasi/))
