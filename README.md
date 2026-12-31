@@ -1,37 +1,19 @@
-<a href="https://tryhackme.com/p/Mth0pe"><img src="https://tryhackme-badges.s3.amazonaws.com/Mth0pe.png" alt="My TryHackMe profile" align="left"></a>
-<img src="assets/kedi.svg" alt="My cat Loki" title="Loki" width="150" align="right">
-<br clear="all">
+<p>
+<img src="assets/oda.svg" alt="Pixel room: a big computer types by itself while my cat Loki walks around" width="100%"><br>
+<sub>The window shows the real weather outside. Loki does what he wants.</sub>
+</p>
 
-### Projects
+<p>
+<img src="assets/projeler.svg" alt="Projects, with my cat Loki sitting on top" width="100%"><br>
+<a href="https://github.com/HQPE/ai-projects-tasinma-gunleri"><img src="assets/kart-moving-days.svg" alt="Moving Days: a calm pixel game where you take things out of boxes and place them in a room" width="49%"></a>
+<a href="https://github.com/HQPE/ai-projects-phishing-avcisi"><img src="assets/kart-phishing-hunter.svg" alt="Phishing Hunter: shows where a suspicious link really goes and which tricks it uses" width="49%"></a>
+</p>
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<h4 align="center">Web game</h4>
-<a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/"><img src="assets/tasinma-gunleri.png" alt="Moving Days" width="100%"></a>
-<b><a href="https://github.com/HQPE/ai-projects-tasinma-gunleri">Moving Days</a></b>: a calm pixel game where you take things out of boxes and place them in a room. <a href="https://hqpe.github.io/ai-projects-tasinma-gunleri/">Play</a>
-</td>
-<td width="50%" valign="top">
-<h4 align="center">CTF writeups</h4>
-<a href="https://github.com/HQPE/TryHackMe_Writeups"><img src="assets/tryhackme.png" alt="TryHackMe writeups" width="100%"></a>
-<b><a href="https://github.com/HQPE/TryHackMe_Writeups">TryHackMe Writeups</a></b>: step-by-step notes for Easy, Medium and event rooms. <a href="https://tryhackme.com/p/Mth0pe">My profile</a>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<h4 align="center">Cybersecurity tool</h4>
-<a href="https://hqpe.github.io/ai-projects-phishing-avcisi/"><img src="assets/phishing.png" alt="Phishing Hunter" width="100%"></a>
-<b><a href="https://github.com/HQPE/ai-projects-phishing-avcisi">Phishing Hunter</a></b>: shows where a suspicious link really goes and which tricks it uses. <a href="https://hqpe.github.io/ai-projects-phishing-avcisi/">Try it</a>
-</td>
-<td width="50%" valign="top">
-<h4 align="center">Desktop app</h4>
-<a href="https://github.com/HQPE/ai-projects-masaustu-bitki"><img src="assets/saksi.png" alt="Saksı" width="100%"></a>
-<b><a href="https://github.com/HQPE/ai-projects-masaustu-bitki">Saksı</a></b> and <b><a href="https://github.com/HQPE/ai-projects-masaustu-kedi">Simit</a></b>: a plant that grows over days on your desktop, and a cat that walks on top of your windows.
-</td>
-</tr>
-</table>
+<details>
+<summary>More projects</summary>
 
-**Other projects**
+- [TryHackMe Writeups](https://github.com/HQPE/TryHackMe_Writeups): step-by-step notes for Easy, Medium and event rooms ([my profile](https://tryhackme.com/p/Mth0pe))
+- [Saksı](https://github.com/HQPE/ai-projects-masaustu-bitki) and [Simit](https://github.com/HQPE/ai-projects-masaustu-kedi): a plant that grows over days on your desktop, and a cat that walks on top of your windows
 - [Campfire](https://github.com/HQPE/ai-projects-masaustu-kamp): a pixel fire and focus timer that grows as you work; Loki sleeps next to it
 - [Cassette](https://github.com/HQPE/ai-projects-masaustu-kaset): shows the song you are playing on a turning pixel cassette on your desktop; Loki listens with headphones
 - [Window Weather](https://github.com/HQPE/ai-projects-masaustu-pencere): a pixel window on your desktop that shows the real weather outside; Loki sits on the windowsill
@@ -45,4 +27,6 @@
 - [NetSec Toolkit](https://github.com/HQPE/ai-projects-netsec-toolkit): subnet calculator, port scanner, SSH log check
 - Other CTF notes: [OverTheWire](https://github.com/HQPE/OverTheWire_Writeup), [LetsDefend](https://github.com/HQPE/LetsDefend)
 
-<sub>The gray British Shorthair at the top right is my cat Loki. He usually sleeps next to my keyboard while I write code.</sub>
+</details>
+
+<a href="https://tryhackme.com/p/Mth0pe"><img src="https://tryhackme-badges.s3.amazonaws.com/Mth0pe.png" alt="My TryHackMe profile"></a>
